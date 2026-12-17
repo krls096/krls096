@@ -78,6 +78,5 @@ My personal site: services, case studies and local SEO pages, prerendered for sp
 
 ## 📫 Contact
 
-- WhatsApp: [+34 644 22 67 71](https://wa.me/34644226771)
 - Email: [contacto@ponentlabs.com](mailto:contacto@ponentlabs.com)
 - Instagram: [@ponentlabs](https://instagram.com/ponentlabs)
