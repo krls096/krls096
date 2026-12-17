@@ -1,10 +1,12 @@
 # Hi, I'm Carlos Cantos 👋
 
-### Automation Developer | n8n, APIs, AI & WhatsApp Integrations
+### Founder of Ponent Labs · Automation & AI for real businesses
 
-I build automation systems and digital products focused on solving real business problems through workflow automation, artificial intelligence and API integrations.
+I build systems that work on their own: AI agents on WhatsApp, process automation with n8n and custom tools for local businesses in Valencia and Castellón, Spain.
 
-My main focus is turning repetitive manual processes into scalable and practical automated systems.
+My rule is simple: connect the tools a business already uses, automate the repetitive part, and let people step in only when the system has doubts.
+
+🌐 [ponentlabs.com](https://ponentlabs.com) · [carlos.ponentlabs.com](https://carlos.ponentlabs.com)
 
 ---
 
@@ -12,94 +14,70 @@ My main focus is turning repetitive manual processes into scalable and practical
 
 ```text
 Automation     → n8n · Webhooks · Workflow Design
-AI             → Claude APIs · AI Agents · LLMs
-Integrations   → REST APIs · WhatsApp · CRM · Web Services
-Development    → JavaScript · TypeScript · HTML · CSS
-Databases      → PostgreSQL · Supabase · Google Sheets
+AI             → AI Agents · LLMs · Claude APIs
+Integrations   → WhatsApp · CRM (Inmovilla) · REST APIs
+Development    → TypeScript · React · Remotion · Cloudflare · Vercel
+Databases      → PostgreSQL · Supabase · D1
 ```
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🏠 Umbral — AI assistant for real-estate agencies
+
+An AI assistant that answers on WhatsApp with the agency's real listings and books viewings, installed on top of the CRM the agency already uses (mainly Inmovilla). No new CRM, no leads waiting for the office to open.
+
+**Built with:** `AI Agents` · `WhatsApp` · `n8n` · `CRM Integrations`
+
+🔗 **[ponentlabs.com/umbral](https://ponentlabs.com/umbral)**
+
+---
+
 ### 💧 WhatsApp Order Automation
 
-A real-world automation system developed for a water distribution company.
+A real-world system for a water distribution company: it reads orders arriving on WhatsApp, identifies the customer and the product, and registers everything automatically. It handled orders from **1,800+ customers** with human review only on doubtful cases.
 
-The system processes customer orders through WhatsApp, identifies customers, understands their requests and manages the resulting orders automatically.
-
-**Built with:** `n8n` · `WhatsApp API` · `AI` · `Google Sheets` · `REST APIs`
-
-**Focus:** Business Process Automation · AI · WhatsApp · Workflow Automation
+**Built with:** `n8n` · `WhatsApp API` · `AI` · `PostgreSQL` · `REST APIs`
 
 ---
 
-### 🏠 InmoFlow
+### 🎬 ponentlabs-remotion-kit
 
-A real estate automation platform concept created to present CRM, communication and automation solutions under a custom brand.
+A reusable Remotion component library for vertical Instagram reels: animated headlines, word-by-word captions, chat scenes, dashboards, notebook pages with marker strokes, camera moves, transitions and a full reel template driven by a single JSON file.
 
-The project explores how automation services can be packaged into a modern SaaS-style product for real estate agencies.
-
-**Built with:** `HTML` · `CSS` · `JavaScript`
-
-🔗 **[View Project](https://github.com/krls096/inmoflow)**
+**Built with:** `Remotion 4` · `React 18` · `TypeScript` · `Zod`
 
 ---
 
-### 📊 Real Estate Automation Dashboard
+### 🗂️ Content Panel for Ponent Labs
 
-An MVP exploring what a CRM-style management interface could look like on top of an automated real estate workflow.
+A web panel to plan, approve and schedule Instagram content for [@ponentlabs](https://instagram.com/ponentlabs), with media uploads and a publishing queue.
 
-The concept combines **WhatsApp + AI + n8n + CRM** to manage leads, buyers and properties from a centralized interface.
-
-**Built with:** `HTML` · `CSS` · `JavaScript`
-
-🔗 **[View Project](https://github.com/krls096/dashboard)**
+**Built with:** `Cloudflare Pages` · `D1` · `R2` · `TypeScript`
 
 ---
 
-### 📱 iOS Link Template
+### 💼 carlos.ponentlabs.com
 
-A mobile-first link-in-bio template inspired by modern iOS interfaces.
+My personal site: services, case studies and local SEO pages, prerendered for speed and search.
 
-Designed to centralize social and personal links while providing a more immersive and visually focused experience.
+**Built with:** `React` · `TypeScript` · `Tailwind CSS` · `Vite` · `Vercel`
 
-**Built with:** `HTML` · `CSS` · `JavaScript`
-
-🔗 **[View Project](https://github.com/krls096/ios-template)**
+🔗 **[carlos.ponentlabs.com](https://carlos.ponentlabs.com)**
 
 ---
 
-## 🧠 Currently Exploring
+## 🧠 Currently
 
-* AI-powered business automation
-* CRM & SaaS systems
-* Advanced n8n workflows
-* WhatsApp Business integrations
-* AI agents and LLM applications
-* Scalable backend architectures
-* GoHighLevel
+* Shipping Umbral to real-estate agencies in Valencia and Castellón
+* Productizing AI content systems for local brands
+* AI agents that plug into the tools businesses already have
 
 ---
 
-## 🎯 My Approach
+## 📫 Contact
 
-I like building projects from **problem → solution → automation → product**.
-
-Rather than automating a process just for the sake of automation, I focus on understanding the workflow first and then designing a system that reduces manual work and creates measurable value.
-
----
-
-## 📫 Connect
-
-🌐 **Portfolio:** 🔗 **[Visit link](https://portfolio-krls.vercel.app/)**
-
-💼 **LinkedIn:** 🔗 **[Visit my profile](https://www.linkedin.com/in/carlos-cantos-blasco-650023437/)**
-
-📧 **Email:** Available on request
-
----
-
-### Let's build something useful.
-
-`Automation` · `AI` · `APIs` · `Software`
+- WhatsApp: [+34 644 22 67 71](https://wa.me/34644226771)
+- Email: [contacto@ponentlabs.com](mailto:contacto@ponentlabs.com)
+- Instagram: [@ponentlabs](https://instagram.com/ponentlabs)
